@@ -1,26 +1,20 @@
+
 {
-  "name": "معصرة البركة الذكية Pro",
+  "name": "البركة Pro - إدارة المعصرة",
   "short_name": "البركة Pro",
-  "description": "منظومة متابعة إنتاج وخزينة معصرة البركة Pro",
-  "start_url": "./index.html",
+  "description": "نظام متابعة وإدارة معاصر الزيتون والمخزون",
+  "start_url": "/Albaraka-_app/index.html",
+  "scope": "/Albaraka-_app/",
   "display": "standalone",
-  "background_color": "#0a0f24",
-  "theme_color": "#0a0f24",
+  "background_color": "#090d1e",
+  "theme_color": "#10b981",
   "orientation": "portrait",
-  "dir": "rtl",
-  "lang": "ar",
   "icons": [
     {
-      "src": "https://jsdelivr.net",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "https://jsdelivr.net",
+      "src": "https://flaticon.com",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
