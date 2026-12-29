@@ -1,5 +1,5 @@
-
 {
+  "id": "/Albaraka-_app/",
   "name": "البركة Pro - إدارة المعصرة",
   "short_name": "البركة Pro",
   "description": "نظام متابعة وإدارة معاصر الزيتون والمخزون",
@@ -11,10 +11,16 @@
   "orientation": "portrait",
   "icons": [
     {
-      "src": "https://flaticon.com",
+      "src": "icon.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
